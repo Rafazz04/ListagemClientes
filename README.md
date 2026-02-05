@@ -36,8 +36,6 @@ Sem uso de DDD ou arquiteturas complexas, conforme o escopo do desafio.
 
 O projeto utiliza **Entity Framework Core Migrations** para versionamento do schema do banco de dados.
 
-### ➕ Criar a migration inicial
-
 Execute o comando abaixo na pasta do projeto:
 
 ```bash
